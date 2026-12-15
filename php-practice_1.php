@@ -16,17 +16,14 @@ var_dump($z / 2);
 echo date('現在時刻は、Y年m月d日 H時i分s秒です。')
 
 // Q4 条件分岐-1 if文
-$device = 'mac';
+$device = 'andriod';
 
-if($device == 'mac'){
-  echo '使用OSは、macです。';
-}else{
-  if($device == 'windows'){
-  echo '使用OSは、windowsです';
+if($device === 'mac' || $device === 'windows'){
+  echo "使用OSは、{$device}です。";
 }else{
   echo 'どちらでもありません。';
 }
-  }
+
 // Q5 条件分岐-2 三項演算子
 $age = 20;
 $message = ($age > 18) ? '成人です' : '未成年です';
